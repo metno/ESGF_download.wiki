@@ -1,10 +1,10 @@
 # Examples
 ## download scripts
 ### rerun all previous downloads recreating all download scripts from the ESGF API
-This will recreate download scripts for all variable / experiment combinations noted in vars_all.txt and experiments_all.txt
+This will recreate download scripts for all variable / experiment combinations noted in `vars_all.txt` and `experiments_all.txt`
 ```
 cd /nird/home/jang/ESGF_download/bin
-./get_dl_scripts.py
+./get_dl_scripts.py --all
 ```
 Because this will do a lot of work, you will see the following warning for 10 seconds before it starts:
 ```
